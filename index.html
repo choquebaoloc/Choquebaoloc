@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Chợ Quê Phường 1 Bảo Lộc 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a Tết market poster, warm and lively
+   IDEA a lantern-lit chợ quê at night: lacquer red stalls, bamboo lantern gold, banana-leaf green
+   PICTURE the real lantern gate photo full-bleed, then real 2025 photos throughout
+   COLOUR lacquer red ground bands, lantern gold accent, leaf green support, warm paper
+   TYPE Be Vietnam Pro 900 display + Be Vietnam Pro text
+   LAYOUT hero full-bleed photo with title in its dark corner; bands below, packages as price columns */
+:root{color-scheme:light dark;--bg:light-dark(#fbf5ea,#1a0c08);--paper:light-dark(#fffaf1,#25130d);--ink:light-dark(#2a140d,#f6eadb);--mute:light-dark(#6e5547,#c9b3a2);--red:light-dark(#8e1f15,#d8513e);--deep:#2b0c07;--gold:#e9b44c;--leaf:light-dark(#2f5a2c,#7fb36f);--line:light-dark(#ead9bf,#43261b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+.in{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4vw,46px);font-weight:900;margin-bottom:14px}
+h3{font-size:20px;font-weight:800}
+p{margin:0 0 12px}
+.lead{font-size:18px;color:var(--mute);max-width:640px}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:18px max(5vw,16px,env(safe-area-inset-right,0px)) 0 max(5vw,16px,env(safe-area-inset-left,0px));padding-top:calc(18px + env(safe-area-inset-top,0px));color:#fff}
+nav b{font-weight:800}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+nav .links a{text-decoration:none;opacity:.9}
+.hero{position:relative;min-height:min(100svh,860px);display:flex;align-items:flex-end;color:#fff;background:#140603 url(img/gate.jpg) center 40%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,6,3,.94) 0%,rgba(20,6,3,.55) 45%,rgba(20,6,3,.15) 75%,rgba(20,6,3,.45) 100%)}
+.hero .in{position:relative;width:100%}
+.hero h1{font-size:clamp(46px,8.5vw,108px);font-weight:900}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:clamp(17px,1.6vw,21px);max-width:620px;margin-top:16px;opacity:.95}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;background:var(--gold);color:#2b0c07}
+.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:18px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.25)}
+.facts b{display:block;font-size:24px;color:var(--gold);line-height:1.1}
+.facts span{font-size:14px;opacity:.85}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);align-items:stretch}
+.ph{border-radius:14px;background:#3a1a10 center/cover;min-height:220px;position:relative;overflow:hidden}
+.ph i{position:absolute;left:10px;bottom:10px;font-style:normal;font-size:13px;color:#fff;background:rgba(20,6,3,.75);padding:4px 10px;border-radius:6px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}
+.sess{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.sess .ph{min-height:260px}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;color:#fff;background:var(--leaf);margin:14px 0 8px}
+.chip.r{background:var(--red)}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.four .ph{min-height:240px;margin-bottom:14px}
+.four p{color:var(--mute);font-size:15px}
+.dark{background:var(--deep);color:#f6eadb}
+.dark .lead{color:#d8c3b2}
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-auto-rows:230px;gap:12px;margin-top:26px}
+.gal .tall{grid-row:span 2}
+.food{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:170px;gap:10px}
+.map{background:#fbf6ec url(img/sodo.jpg) center/contain no-repeat;border:1px solid var(--line);border-radius:14px;aspect-ratio:2.5/1;margin-top:22px}
+.spots{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+.spots .card{padding:16px}
+.spots p{font-size:14px;color:var(--mute);margin:6px 0 0}
+.red{background:var(--red);color:#fff}
+.red .lead{color:#f8dcd2}
+.pk{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px;margin-top:28px;align-items:stretch}
+.tier{background:#fff8ee;color:#2a140d;border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.tier.main{background:linear-gradient(160deg,#f6cf72,#e2a43a)}
+.tier small{font-size:13px;font-weight:800;letter-spacing:.04em;color:#8e1f15}
+.price{font-size:clamp(28px,2.7vw,36px);font-weight:900;line-height:1;margin:10px 0 4px;white-space:nowrap}
+.slots{font-size:14px;font-weight:700;color:#6e3a20}
+.tier ul{margin:18px 0 0;padding:0;list-style:none}
+.tier li{position:relative;padding-left:22px;margin-bottom:9px;font-size:15px;line-height:1.45}
+.tier li:before{content:"";position:absolute;left:2px;top:7px;width:9px;height:9px;border-radius:2px;transform:rotate(45deg);background:#8e1f15}
+.tier li.s{color:#7b5a45}
+.tier li.s:before{background:#c9a27a}
+.note{font-size:13px;margin-top:16px;opacity:.85}
+.booth{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.booth .card{display:flex;flex-direction:column;gap:6px}
+.booth .price{font-size:clamp(28px,2.7vw,36px);color:var(--red)}
+.booth .sz{font-weight:700}
+.booth p{color:var(--mute);font-size:15px;margin:0}
+.perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.perks span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--red);margin-top:26px}
+.tl div{padding:14px 12px 0 0}
+.tl b{color:var(--red);white-space:nowrap}
+.tl p{font-size:15px;margin:2px 0 0}
+.contact{position:relative;color:#fff;background:#140603 url(img/aerial.jpg) center/cover}
+.contact:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,6,3,.95),rgba(20,6,3,.5))}
+.contact .in{position:relative}
+.tel{font-size:clamp(40px,6vw,72px);font-weight:900;color:var(--gold);text-decoration:none;white-space:nowrap;line-height:1}
+footer{background:var(--deep);color:#c9b3a2;font-size:14px}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.four{grid-template-columns:1fr 1fr}.spots{grid-template-columns:repeat(3,1fr)}.pk{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal .tall{grid-row:span 1;grid-column:span 2}}
+@media(max-width:600px){nav .links{display:none}.two,.sess,.booth{grid-template-columns:1fr}.four,.spots{grid-template-columns:1fr 1fr}.tl{grid-template-columns:1fr;border-top:0;border-left:3px solid var(--red)}.tl div{padding:0 0 12px 14px}.food{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.gal{grid-auto-rows:170px}.map{aspect-ratio:1.6/1}}
+</style>
+
+<nav><b>Chợ Quê Phường 1 · 2026</b><div class="links"><a href="#chuong-trinh">Chương trình</a><a href="#gian-hang">Gian hàng</a><a href="#lien-he">Liên hệ</a></div></nav>
+
+<header class="hero band">
+  <div class="in">
+    <h1>Chợ Quê Phường 1<br><span>Bảo Lộc 2026</span></h1>
+    <p>Ba ngày, ba đêm hội chợ Tết sớm trên phố đi bộ: sản phẩm OCOP, món quê ba miền, Hội thi Hoa Lan và ca nhạc, lô tô mỗi tối.</p>
+    <div class="cta"><a class="btn" href="#gian-hang">Đăng ký gian hàng</a><a class="btn o" href="#lien-he">Liên hệ Ban tổ chức</a></div>
+    <div class="facts">
+      <div><b>18 – 20/12/2026</b><span>Thứ Sáu đến Chủ Nhật</span></div>
+      <div><b>7h30 – 21h30</b><span>Mở cửa mỗi ngày</span></div>
+      <div><b>Phố đi bộ 28/3</b><span>Khu hồ Đồng Nai, Phường 1</span></div>
+      <div><b>73 gian hàng</b><span>OCOP, ẩm thực, hoa lan, nhãn hàng</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="chuong-trinh">
+  <div class="in">
+    <h2>Ngày mở cửa tự do, tối là hội chợ có vé</h2>
+    <p class="lead">Hưởng ứng Festival Hoa Đà Lạt lần thứ XI – năm 2026, Chợ Quê trở lại phố đi bộ sau một năm 2025 đông kín người ở khu ẩm thực và các tiểu cảnh chụp ảnh.</p>
+    <div class="sess">
+      <div><div class="ph" style="background-image:url(img/tieucanh.jpg)"><i>Tiểu cảnh “Ăn Tết Chợ Quê” 2025</i></div><span class="chip">Phiên ngày · 7h30 – 16h30 · vào cửa tự do</span><p>Mua sắm sản phẩm OCOP, nông sản, đặc sản Bảo Lộc; xem Hội thi Hoa Lan; chụp ảnh tại tiểu cảnh và chơi ném vòng, kéo co, ô ăn quan.</p></div>
+      <div><div class="ph" style="background-image:url(img/crowd.jpg)"><i>Đêm nhạc Chợ Quê 2025</i></div><span class="chip r">Phiên tối · 16h30 – 21h30 · vé 90.000đ</span><p>Một vé gồm lượt vào cổng và 3 suất ăn tại khu ẩm thực quê. Ba đêm ca nhạc với MC Thanh Bạch, ban nhạc Thời Báo, ban nhạc Sài Gòn, ca sĩ khách mời và lô tô.</p></div>
+    </div>
+    <div class="four">
+      <div><div class="ph" style="background-image:url(img/f1.jpg)"></div><h3>Khu ẩm thực quê</h3><p>10 quầy, khoảng 30 món bánh, món quê ba miền bày trên mẹt tre, lá chuối.</p></div>
+      <div><div class="ph" style="background-image:url(img/hoalan.jpg)"></div><h3>Hội thi Hoa Lan lần II</h3><p>Khoảng 600 tác phẩm, 5 bộ môn, giải thưởng 65 triệu đồng. Khai mạc 8h00 ngày 18/12.</p></div>
+      <div><div class="ph" style="background-image:url(img/stage.jpg);background-position:70% center"></div><h3>Sân khấu 16 m</h3><p>LED trung tâm 6 × 4 m, hai cánh 3 × 4 m. Khai mạc, ca nhạc, lô tô ba đêm.</p></div>
+      <div><div class="ph" style="background-image:url(img/aodai.jpg)"></div><h3>Check-in Tết sớm</h3><p>Cổng đèn lồng tre, mái tranh, xe hoa, photobooth gần cổng.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="in">
+    <h2>Năm 2025, phố đi bộ đã kín người</h2>
+    <p class="lead">Hình ảnh thật từ Chợ Quê 2025, nơi năm nay hội chợ quay lại với quy mô lớn hơn.</p>
+    <div class="gal">
+      <div class="ph tall" style="background-image:url(img/aerial.jpg)"><i>Toàn tuyến nhìn từ trên cao</i></div>
+      <div class="ph" style="background-image:url(img/khaimac.jpg)"><i>Lễ khai mạc</i></div>
+      <div class="ph" style="background-image:url(img/quay.jpg)"><i>Quầy ẩm thực quê</i></div>
+      <div class="ph" style="background-image:url(img/aodai2.jpg)"><i>Áo dài dạo chợ</i></div>
+      <div class="ph" style="background-image:url(img/night.jpg)"><i>Phố hội về đêm</i></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in two">
+    <div>
+      <h2>Mỗi vé tối là ba lần ghé quầy ẩm thực</h2>
+      <p class="lead">Vé 90.000đ có 4 phần xé: 1 phần vào cổng, 3 phần đổi suất ăn. Khu ẩm thực quê sát sân khấu là nơi đông nhất hội chợ, rất hợp cho đồ uống, thực phẩm, gia vị sampling và tặng kèm.</p>
+      <p>Kế hoạch phát hành 3.000 – 7.000 vé phiên tối trong ba đêm.</p>
+    </div>
+    <div class="food">
+      <div class="ph" style="min-height:0;background-image:url(img/f2.jpg)"></div>
+      <div class="ph" style="min-height:0;background-image:url(img/f3.jpg)"></div>
+      <div class="ph" style="min-height:0;background-image:url(img/f4.jpg)"></div>
+      <div class="ph" style="min-height:0;background-image:url(img/f5.jpg)"></div>
+      <div class="ph" style="min-height:0;background-image:url(img/tieucanh2.jpg)"></div>
+      <div class="ph" style="min-height:0;background-image:url(img/xichlo.jpg)"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="in">
+    <h2>Một trục đi bộ, khách đi qua mọi vị trí</h2>
+    <p class="lead">Khách đi một chiều từ cổng chào về phía sân khấu, qua gian OCOP, hai dãy gian hàng, sân trò chơi và khu ẩm thực.</p>
+    <div class="map" role="img" aria-label="Sơ đồ tổng quan gian hàng Chợ Quê Phường 1 Bảo Lộc 2026"></div>
+    <div class="spots">
+      <div class="card"><h3>Cổng chào</h3><p>Cổng đèn lồng tre, điểm chụp ảnh đầu tiên.</p></div>
+      <div class="card"><h3>Sân khấu LED</h3><p>TVC, logo, MC xướng tên ba đêm.</p></div>
+      <div class="card"><h3>Vé phiên tối</h3><p>Khách giữ suốt buổi để đổi suất ăn.</p></div>
+      <div class="card"><h3>Photobooth</h3><p>Khung ảnh theo khách về nhà.</p></div>
+      <div class="card"><h3>Gian hàng</h3><p>Mái tranh, đèn lồng đồng bộ.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="gian-hang">
+  <div class="in">
+    <h2>Thuê gian hàng</h2>
+    <p class="lead">Giá trọn 3 ngày, 18 – 20/12/2026. Gian hàng mái tranh, đèn lồng tre đồng bộ theo mẫu năm 2025.</p>
+    <div class="booth">
+      <div class="card"><span class="sz">Gian lớn hai bên đường · 4 × 3 m</span><div class="price">4.000.000đ</div><p>Dành cho gian F&amp;B: đồ ăn, đồ uống, đặc sản.</p></div>
+      <div class="card"><span class="sz">Gian lớn hai bên đường · 4 × 3 m</span><div class="price">4.500.000đ</div><p>Dành cho gian bán lẻ: hàng hóa, nông sản, OCOP, dịch vụ.</p></div>
+      <div class="card"><span class="sz">Gian giữa đường · 1,5 × 3 m</span><div class="price">3.000.000đ</div><p>Gian nhỏ ngay trục khách đi, phù hợp món ăn vặt, quà lưu niệm.</p></div>
+    </div>
+    <div class="perks"><span>Bán cả ngày 7h30 – 21h30</span><span>Tối có ca nhạc, lô tô kéo khách</span><span>Điện, nước có hỗ trợ</span><span>Truyền thông chung của hội chợ</span><span>An ninh, vệ sinh theo ca</span></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="in">
+    <h2>Các mốc chính</h2>
+    <div class="tl">
+      <div><b>05/12</b><p>Khởi động truyền thông</p></div>
+      <div><b>12 – 17/12</b><p>Lắp dựng, trang trí</p></div>
+      <div><b>18 – 20/12</b><p>Hội chợ diễn ra</p></div>
+      <div><b>21 – 23/12</b><p>Thu dọn, trả mặt bằng</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="lien-he">
+  <div class="in">
+    <h2 style="color:#fff">Hẹn gặp tại Chợ Quê</h2>
+    <p style="opacity:.9;max-width:560px">Liên hệ Ban tổ chức để chọn vị trí gian hàng, đặt vé và hợp tác cùng chương trình.</p>
+    <a class="tel" href="tel:0907135172">0907 135 172</a>
+    <p style="margin-top:14px;opacity:.9">Ban tổ chức Chợ Quê Phường 1 Bảo Lộc 2026 · Đơn vị triển khai: Sol Media<br>TikTok: Chợ quê Bảo Lộc · #ChoQueBaoLoc #ChoQueOCOP #FestivalHoaDaLat2026</p>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:22px">
+  <div class="in"><span>Chợ Quê Phường 1 Bảo Lộc 2026 · Phố đi bộ đường 28/3, Phường 1, Bảo Lộc</span><span>Ảnh: tư liệu Chợ Quê 2025 và phối cảnh thiết kế 2026</span></div>
+</footer>
+
+</html>
