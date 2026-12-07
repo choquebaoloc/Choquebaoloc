@@ -95,11 +95,27 @@ nav .links a{text-decoration:none;opacity:.9}
 .tel{font-size:clamp(40px,6vw,72px);font-weight:900;color:var(--gold);text-decoration:none;white-space:nowrap;line-height:1}
 footer{background:var(--deep);color:#c9b3a2;font-size:14px}
 footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:900px){.why{grid-template-columns:1fr 1fr}.four{grid-template-columns:1fr 1fr}.spots{grid-template-columns:repeat(3,1fr)}.pk{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal .tall{grid-row:span 1;grid-column:span 2}}
-@media(max-width:600px){nav .links{display:none}.two,.sess,.booth,.why{grid-template-columns:1fr}.four,.spots{grid-template-columns:1fr 1fr}.tl{grid-template-columns:1fr;border-top:0;border-left:3px solid var(--red)}.tl div{padding:0 0 12px 14px}.food{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.gal{grid-auto-rows:170px}.map{aspect-ratio:1.6/1}}
+.loto{background:radial-gradient(ellipse at 80% 0%,rgba(233,180,76,.18),transparent 55%),linear-gradient(170deg,#0f2a17 0%,#1a0c08 70%)}
+.loto h2 span{color:var(--gold)}
+.lbanner{margin-top:26px;border-radius:16px;aspect-ratio:1600/601;background:#0f2a17 url(img/loto-banner.jpg) center/cover;border:1px solid rgba(233,180,76,.35)}
+.lgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-top:18px;align-items:start}
+.vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;border:1px solid rgba(233,180,76,.35)}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vcap{font-size:14px;color:#d8c3b2;margin:10px 0 0}
+.who{display:grid;gap:18px}
+.act{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;background:rgba(255,250,241,.06);border:1px solid rgba(233,180,76,.3);border-radius:16px;padding:16px}
+.act .av{width:110px;aspect-ratio:1;border-radius:50%;background:#0f2a17 center/cover;border:3px solid var(--gold)}
+.act .av.mc{border-radius:14px;aspect-ratio:3/4;background-position:center 15%}
+.act small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.act h3{color:#fff}
+.act p{font-size:15px;color:#d8c3b2;margin:6px 0 0}
+.lnights{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.lnights span{background:var(--gold);color:#2b0c07;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px}
+@media(max-width:900px){.lgrid{grid-template-columns:1fr}.why{grid-template-columns:1fr 1fr}.four{grid-template-columns:1fr 1fr}.spots{grid-template-columns:repeat(3,1fr)}.pk{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal .tall{grid-row:span 1;grid-column:span 2}}
+@media(max-width:600px){nav .links{display:none}.act{grid-template-columns:84px 1fr}.act .av{width:84px}.two,.sess,.booth,.why{grid-template-columns:1fr}.four,.spots{grid-template-columns:1fr 1fr}.tl{grid-template-columns:1fr;border-top:0;border-left:3px solid var(--red)}.tl div{padding:0 0 12px 14px}.food{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.gal{grid-auto-rows:170px}.map{aspect-ratio:1.6/1}}
 </style>
 
-<nav><b>Chợ Quê Phường 1 · 2026</b><div class="links"><a href="#chuong-trinh">Chương trình</a><a href="#gian-hang">Gian hàng</a><a href="#lien-he">Liên hệ</a></div></nav>
+<nav><b>Chợ Quê Phường 1 · 2026</b><div class="links"><a href="#chuong-trinh">Chương trình</a><a href="#lo-to">Lô tô</a><a href="#gian-hang">Gian hàng</a><a href="#lien-he">Liên hệ</a></div></nav>
 
 <header class="hero band">
   <div class="in">
@@ -121,7 +137,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="lead">Hưởng ứng Festival Hoa Đà Lạt lần thứ XI – năm 2026, Chợ Quê trở lại phố đi bộ sau một năm 2025 đông kín người ở khu ẩm thực và các tiểu cảnh chụp ảnh.</p>
     <div class="sess">
       <div><div class="ph" style="background-image:url(img/tieucanh.jpg)"><i>Tiểu cảnh Chợ Quê 2025</i></div><span class="chip">Phiên ngày · 7h30 – 16h30 · vào cửa tự do</span><p>Mua sắm sản phẩm OCOP, nông sản, đặc sản Bảo Lộc; xem Hội thi Hoa Lan; chụp ảnh tại tiểu cảnh và chơi ném vòng, kéo co, ô ăn quan.</p></div>
-      <div><div class="ph" style="background-image:url(img/crowd.jpg)"><i>Đêm nhạc Chợ Quê 2025</i></div><span class="chip r">Phiên tối · 16h30 – 21h30 · vé 90.000đ</span><p>Một vé gồm lượt vào cổng và 3 suất ăn tại khu ẩm thực quê. Ba đêm ca nhạc với MC Thanh Bạch, ban nhạc Thời Báo, ban nhạc Sài Gòn, ca sĩ khách mời và lô tô.</p></div>
+      <div><div class="ph" style="background-image:url(img/crowd.jpg)"><i>Đêm nhạc Chợ Quê 2025</i></div><span class="chip r">Phiên tối · 16h30 – 21h30 · vé 90.000đ</span><p>Một vé gồm lượt vào cổng và 3 suất ăn tại khu ẩm thực quê. Ba đêm ca nhạc và lô tô với Đoàn lô tô Sài Gòn Tân Thời, MC Thanh Bạch, ban nhạc Thời Báo, ban nhạc Sài Gòn và ca sĩ khách mời.</p></div>
     </div>
     <div class="four">
       <div><div class="ph" style="background-image:url(img/f1.jpg)"></div><h3>Khu ẩm thực quê</h3><p>10 quầy, khoảng 30 món bánh, món quê ba miền bày trên mẹt tre, lá chuối.</p></div>
@@ -129,6 +145,25 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div><div class="ph" style="background-image:url(img/stage.jpg);background-position:70% center"></div><h3>Sân khấu 16 m</h3><p>LED trung tâm 6 × 4 m, hai cánh 3 × 4 m. Khai mạc, ca nhạc, lô tô ba đêm.</p></div>
       <div><div class="ph" style="background-image:url(img/aodai.jpg)"></div><h3>Khu vực chụp hình</h3><p>Ngay sau cổng chính: mái tranh, xe hoa, tiểu cảnh, cổng đèn lồng tre.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="band dark loto" id="lo-to">
+  <div class="in">
+    <h2>Ba đêm lô tô, ca nhạc cùng <span>Sài Gòn Tân Thời</span></h2>
+    <p class="lead">Đoàn lô tô Sài Gòn Tân Thời và MC Thanh Bạch đã nhận lời về Chợ Quê. Hô lô tô, hát hò, cười hết cỡ trên sân khấu LED 16 m, mỗi tối 16h30 – 21h30, từ 18 đến 20/12.</p>
+    <div class="lbanner" role="img" aria-label="Đoàn lô tô Sài Gòn Tân Thời"></div>
+    <div class="lgrid">
+      <div>
+        <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/n0PnVOmfBSk" title="Đoàn lô tô Sài Gòn Tân Thời" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <p class="vcap">Xem trước một đêm diễn của Đoàn lô tô Sài Gòn Tân Thời.</p>
+      </div>
+      <div class="who">
+        <div class="act"><div class="av" style="background-image:url(img/loto-logo.jpg)"></div><div><small>Đoàn lô tô</small><h3>Sài Gòn Tân Thời</h3><p>Hơn 1,4 triệu người theo dõi trên TikTok và 1,1 triệu trên Facebook. Ba đêm hô lô tô ngay tại phố đi bộ Bảo Lộc.</p></div></div>
+        <div class="act"><div class="av mc" style="background-image:url(img/mc-thanhbach.jpg)"></div><div><small>Dẫn chương trình</small><h3>MC Thanh Bạch</h3><p>Dẫn dắt các đêm ca nhạc, lô tô trên sân khấu chính.</p></div></div>
+      </div>
+    </div>
+    <div class="lnights"><span>Thứ Sáu 18/12</span><span>Thứ Bảy 19/12</span><span>Chủ Nhật 20/12</span><span>16h30 – 21h30 · vé 90.000đ</span></div>
   </div>
 </section>
 
