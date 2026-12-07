@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a Tết market poster, warm and lively
+/* VOICE occasion: a year-end market poster, warm and lively
    IDEA a lantern-lit chợ quê at night: lacquer red stalls, bamboo lantern gold, banana-leaf green
    PICTURE the real lantern gate photo full-bleed, then real 2025 photos throughout
    COLOUR lacquer red ground bands, lantern gold accent, leaf green support, warm paper
@@ -77,6 +77,12 @@ nav .links a{text-decoration:none;opacity:.9}
 .booth .price{font-size:clamp(28px,2.7vw,36px);color:var(--red)}
 .booth .sz{font-weight:700}
 .booth p{color:var(--mute);font-size:15px;margin:0}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.why .card{display:flex;flex-direction:column;gap:8px}
+.why b{font-size:34px;font-weight:900;color:var(--red);line-height:1}
+.why p{color:var(--mute);font-size:15px;margin:0}
+.hold{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:22px;padding:22px 26px;border-radius:16px;background:var(--red);color:#fff}
+.hold>div{flex:1 1 420px}.hold p{margin:6px 0 0;opacity:.92;font-size:15px}
 .perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .perks span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
 .tl{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--red);margin-top:26px}
@@ -89,8 +95,8 @@ nav .links a{text-decoration:none;opacity:.9}
 .tel{font-size:clamp(40px,6vw,72px);font-weight:900;color:var(--gold);text-decoration:none;white-space:nowrap;line-height:1}
 footer{background:var(--deep);color:#c9b3a2;font-size:14px}
 footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:900px){.four{grid-template-columns:1fr 1fr}.spots{grid-template-columns:repeat(3,1fr)}.pk{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal .tall{grid-row:span 1;grid-column:span 2}}
-@media(max-width:600px){nav .links{display:none}.two,.sess,.booth{grid-template-columns:1fr}.four,.spots{grid-template-columns:1fr 1fr}.tl{grid-template-columns:1fr;border-top:0;border-left:3px solid var(--red)}.tl div{padding:0 0 12px 14px}.food{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.gal{grid-auto-rows:170px}.map{aspect-ratio:1.6/1}}
+@media(max-width:900px){.why{grid-template-columns:1fr 1fr}.four{grid-template-columns:1fr 1fr}.spots{grid-template-columns:repeat(3,1fr)}.pk{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal .tall{grid-row:span 1;grid-column:span 2}}
+@media(max-width:600px){nav .links{display:none}.two,.sess,.booth,.why{grid-template-columns:1fr}.four,.spots{grid-template-columns:1fr 1fr}.tl{grid-template-columns:1fr;border-top:0;border-left:3px solid var(--red)}.tl div{padding:0 0 12px 14px}.food{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.gal{grid-auto-rows:170px}.map{aspect-ratio:1.6/1}}
 </style>
 
 <nav><b>Chợ Quê Phường 1 · 2026</b><div class="links"><a href="#chuong-trinh">Chương trình</a><a href="#gian-hang">Gian hàng</a><a href="#lien-he">Liên hệ</a></div></nav>
@@ -98,7 +104,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header class="hero band">
   <div class="in">
     <h1>Chợ Quê Phường 1<br><span>Bảo Lộc 2026</span></h1>
-    <p>Ba ngày, ba đêm hội chợ Tết sớm trên phố đi bộ: sản phẩm OCOP, món quê ba miền, Hội thi Hoa Lan và ca nhạc, lô tô mỗi tối.</p>
+    <p>Ba ngày, ba đêm hội chợ cuối năm trên phố đi bộ: sản phẩm OCOP, món quê ba miền, Hội thi Hoa Lan và ca nhạc, lô tô mỗi tối.</p>
     <div class="cta"><a class="btn" href="#gian-hang">Đăng ký gian hàng</a><a class="btn o" href="#lien-he">Liên hệ Ban tổ chức</a></div>
     <div class="facts">
       <div><b>18 – 20/12/2026</b><span>Thứ Sáu đến Chủ Nhật</span></div>
@@ -114,7 +120,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <h2>Ngày mở cửa tự do, tối là hội chợ có vé</h2>
     <p class="lead">Hưởng ứng Festival Hoa Đà Lạt lần thứ XI – năm 2026, Chợ Quê trở lại phố đi bộ sau một năm 2025 đông kín người ở khu ẩm thực và các tiểu cảnh chụp ảnh.</p>
     <div class="sess">
-      <div><div class="ph" style="background-image:url(img/tieucanh.jpg)"><i>Tiểu cảnh “Ăn Tết Chợ Quê” 2025</i></div><span class="chip">Phiên ngày · 7h30 – 16h30 · vào cửa tự do</span><p>Mua sắm sản phẩm OCOP, nông sản, đặc sản Bảo Lộc; xem Hội thi Hoa Lan; chụp ảnh tại tiểu cảnh và chơi ném vòng, kéo co, ô ăn quan.</p></div>
+      <div><div class="ph" style="background-image:url(img/tieucanh.jpg)"><i>Tiểu cảnh Chợ Quê 2025</i></div><span class="chip">Phiên ngày · 7h30 – 16h30 · vào cửa tự do</span><p>Mua sắm sản phẩm OCOP, nông sản, đặc sản Bảo Lộc; xem Hội thi Hoa Lan; chụp ảnh tại tiểu cảnh và chơi ném vòng, kéo co, ô ăn quan.</p></div>
       <div><div class="ph" style="background-image:url(img/crowd.jpg)"><i>Đêm nhạc Chợ Quê 2025</i></div><span class="chip r">Phiên tối · 16h30 – 21h30 · vé 90.000đ</span><p>Một vé gồm lượt vào cổng và 3 suất ăn tại khu ẩm thực quê. Ba đêm ca nhạc với MC Thanh Bạch, ban nhạc Thời Báo, ban nhạc Sài Gòn, ca sĩ khách mời và lô tô.</p></div>
     </div>
     <div class="four">
@@ -175,12 +181,19 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="band" id="gian-hang">
   <div class="in">
-    <h2>Thuê gian hàng</h2>
-    <p class="lead">Giá trọn 3 ngày, 18 – 20/12/2026, đồng giá 4.000.000đ mọi vị trí. Gian hàng mái tranh, đèn lồng tre đồng bộ theo mẫu năm 2025.</p>
-    <div class="booth">
-      <div class="card"><span class="sz">Gian cho thuê 01 – 40 · 3 × 3 m</span><div class="price">4.000.000đ</div><p>Đồng giá mọi vị trí. Dành cho F&amp;B, bán lẻ, nông sản, OCOP, dịch vụ.</p></div>
-      <div class="card"><span class="sz">Trò chơi dân gian · phụ kiện P01 – P06</span><div class="price">4.000.000đ</div><p>Giữa đường, gần cổng chính, ngay trục khách đi.</p></div>
-      <div class="card"><span class="sz">Cách giữ gian</span><div class="price">0907 135 172</div><p>Chọn số gian còn trống trên sơ đồ, gọi hoặc Zalo báo số và đặt cọc. Ai cọc trước chọn trước.</p></div>
+    <h2>Vì sao nên mở sạp tại Chợ Quê</h2>
+    <p class="lead">Ba ngày, ba đêm 18 – 20/12/2026, mùa chi tiêu cuối năm, trên phố đi bộ 28/3 ngay khu hồ Đồng Nai.</p>
+    <div class="why">
+      <div class="card"><b>01</b><h3>Dự kiến 5.000 – 8.000 khách phiên tối</h3><p>Chưa kể khách tham quan tự do ban ngày từ 7h30.</p></div>
+      <div class="card"><b>02</b><h3>Khách đến để ăn, chơi và mua sắm</h3><p>Khách phiên tối đã mua vé vào chợ, đúng mùa chi tiêu cuối năm.</p></div>
+      <div class="card"><b>03</b><h3>Giữ chân khách tới 21h30</h3><p>Ba đêm ca nhạc, lô tô trên sân khấu LED 16 m và khoảng 600 tác phẩm Hội thi Hoa Lan.</p></div>
+      <div class="card"><b>04</b><h3>Gian hàng nằm ngay đường khách đi</h3><p>Khách đi một chiều từ cổng chào về sân khấu, ngang qua từng gian.</p></div>
+      <div class="card"><b>05</b><h3>Thương hiệu đã có khách quen</h3><p>Chợ Quê 2025 phố đi bộ kín người; năm nay quy mô lớn hơn với 77 gian.</p></div>
+      <div class="card"><b>06</b><h3>Sạp dựng sẵn, được quảng bá chung</h3><p>Sạp mái tranh 3 × 3 m, hỗ trợ điện nước; truyền thông TikTok, KOL, KOC, báo địa phương.</p></div>
+    </div>
+    <div class="hold">
+      <div><h3>Số gian có hạn, đăng ký sớm để chọn vị trí đẹp</h3><p>40 gian 01 – 40 cho F&amp;B, bán lẻ, nông sản, OCOP, dịch vụ và 6 gian trò chơi, phụ kiện P01 – P06. Chọn số gian còn trống trên sơ đồ, gọi hoặc Zalo cho Ban tổ chức để được tư vấn và giữ chỗ.</p></div>
+      <a class="btn" href="tel:0907135172">Gọi 0907 135 172</a>
     </div>
     <div class="perks"><span>Bán cả ngày 7h30 – 21h30</span><span>Tối có ca nhạc, lô tô kéo khách</span><span>Điện, nước có hỗ trợ</span><span>Truyền thông chung của hội chợ</span><span>An ninh, vệ sinh theo ca</span></div>
   </div>
